@@ -36,3 +36,29 @@ python manage.py migrate
 5. Start server:
 
 python manage.py runserver
+
+## API Endpoint Reference
+
+Method| Endpoint| Function
+POST| "/api/register/"| Register user
+POST| "/api/token/"| User login
+POST| "/api/token/refresh/"| Refresh JWT
+GET| "/api/tasks/"| View all tasks
+POST| "/api/tasks/"| Create task
+GET| "/api/tasks/{id}/"| View specific task
+PUT| "/api/tasks/{id}/"| Update task
+PATCH| "/api/tasks/{id}/"| Partial update
+DELETE| "/api/tasks/{id}/"| Delete task
+
+## Authentication
+
+This API uses JWT authentication.
+
+For protected endpoints, add this request header:
+
+"Authorization: Bearer <access_token>"
+
+## Testing
+
+All API endpoints are tested using Postman.
+
